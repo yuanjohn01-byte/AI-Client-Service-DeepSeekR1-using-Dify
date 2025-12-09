@@ -10,6 +10,7 @@ import { ServicesSection } from "@/components/layout/sections/services";
 import { SponsorsSection } from "@/components/layout/sections/sponsors";
 import { TeamSection } from "@/components/layout/sections/team";
 import { TestimonialSection } from "@/components/layout/sections/testimonial";
+import { ChatbotFloatButton } from "@/components/chatbot-float-button";
 
 export const metadata = {
   title: "Shadcn - Landing template",
@@ -54,6 +55,7 @@ export default function Home() {
       <ContactSection />
       <FAQSection />
       <FooterSection />
+      <ChatbotFloatButton />
     </>
   );
 }
